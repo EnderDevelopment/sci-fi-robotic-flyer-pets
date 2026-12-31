@@ -1,0 +1,113 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mbr:mini_ares",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_tameable": true
+    },
+    "component_groups": {
+      "mbr:wild": {
+        "minecraft:behavior.random_hover": {
+          "priority": 6,
+          "xz_dist": 6,
+          "y_dist": 2,
+          "y_offset": 1.0,
+          "interval": 3
+        }
+      },
+      "mbr:tamed": {
+        "minecraft:is_tamed": {},
+        "minecraft:behavior.stay_while_sitting": {
+          "priority": 2
+        },
+        "minecraft:behavior.follow_owner": {
+          "priority": 4,
+          "speed_multiplier": 1.0,
+          "start_distance": 6,
+          "stop_distance": 2
+        },
+        "minecraft:behavior.random_hover": {
+          "priority": 7,
+          "xz_dist": 4,
+          "y_dist": 2,
+          "y_offset": 1.0,
+          "interval": 5
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["mini_robot", "mob"]
+      },
+      "minecraft:nameable": {},
+      "minecraft:health": {
+        "value": 30,
+        "max": 30
+      },
+      "minecraft:collision_box": {
+        "width": 0.5,
+        "height": 0.6
+      },
+      "minecraft:scale": {
+        "value": 0.8
+      },
+      "minecraft:movement": {
+        "value": 0.25
+      },
+      "minecraft:movement.hover": {},
+      "minecraft:navigation.hover": {
+        "avoid_damage_blocks": true,
+        "avoid_water": true,
+        "can_path_over_water": true,
+        "hover_height": 0.6
+      },
+      "minecraft:can_fly": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:breathable": {
+        "breathes_air": true,
+        "breathes_water": false
+      },
+      "minecraft:leashable": {
+        "presets": [{"can_be_healed_by_levitation": false}]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:tameable": {
+        "probability": 1.0,
+        "tame_items": ["minecraft:iron_block"],
+        "tame_event": {
+          "event": "mbr:on_tame",
+          "target": "self"
+        }
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 8,
+        "look_distance": 8.0
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 9
+      }
+    },
+    "events": {
+      "mbr:on_tame": {
+        "add": { "component_groups": ["mbr:tamed"] },
+        "remove": { "component_groups": ["mbr:wild"] }
+      },
+      "minecraft:entity_spawned": {
+        "add": { "component_groups": ["mbr:wild"] }
+      }
+    }
+  }
+}

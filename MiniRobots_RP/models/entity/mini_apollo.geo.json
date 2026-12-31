@@ -1,0 +1,60 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mini_apollo",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [0, 0.75, 0]
+      },
+      "bones": [
+        {"name": "root", "pivot": [0, 0, 0]},
+        {"name": "body", "parent": "root", "pivot": [0, 3, 0],
+         "cubes": [
+           {"origin": [-3, 1, -2.5], "size": [6, 4, 5], "uv": [0, 0]},
+           {"origin": [-2, 5, -1.5], "size": [4, 1, 3], "uv": [0, 9]}
+         ]},
+        {"name": "head", "parent": "body", "pivot": [0, 6, 0],
+         "cubes": [
+           {"origin": [-2.5, 6, -2.5], "size": [5, 4, 5], "uv": [22, 0]},
+           {"origin": [-1.5, 10, -0.5], "size": [3, 1, 1], "uv": [22, 9], "inflate": 0.01}
+         ]},
+        {"name": "visor", "parent": "head", "pivot": [0, 8, -2.5],
+         "cubes": [
+           {"origin": [-2, 7, -3.0], "size": [4, 1.5, 1], "uv": [0, 20], "inflate": 0.02}
+         ]},
+        {"name": "halo_ring", "parent": "head", "pivot": [0, 10.5, 0],
+         "cubes": [
+           {"origin": [-2, 10.5, -2], "size": [4, 0.5, 4], "uv": [26, 20], "inflate": 0.02}
+         ]},
+        {"name": "wing_left", "parent": "body", "pivot": [-3.5, 4.5, 0],
+         "cubes": [
+           {"origin": [-6.5, 3.5, -1], "size": [3, 0.5, 3], "uv": [40, 0]}
+         ]},
+        {"name": "wing_right", "parent": "body", "pivot": [3.5, 4.5, 0],
+         "cubes": [
+           {"origin": [3.5, 3.5, -1], "size": [3, 0.5, 3], "uv": [40, 0]}
+         ]},
+        {"name": "cannon_left", "parent": "body", "pivot": [-3, 2.5, 0],
+         "cubes": [
+           {"origin": [-3.75, 0.5, -0.75], "size": [1.5, 3, 1.5], "uv": [40, 5]}
+         ]},
+        {"name": "cannon_right", "parent": "body", "pivot": [3, 2.5, 0],
+         "cubes": [
+           {"origin": [2.25, 0.5, -0.75], "size": [1.5, 3, 1.5], "uv": [40, 5]}
+         ]},
+        {"name": "thruster_left", "parent": "body", "pivot": [-2, 0.5, 0],
+         "cubes": [
+           {"origin": [-3, -1.5, -1], "size": [2, 2.5, 2], "uv": [48, 0]}
+         ]},
+        {"name": "thruster_right", "parent": "body", "pivot": [2, 0.5, 0],
+         "cubes": [
+           {"origin": [1, -1.5, -1], "size": [2, 2.5, 2], "uv": [48, 0]}
+         ]}
+      ]
+    }
+  ]
+}

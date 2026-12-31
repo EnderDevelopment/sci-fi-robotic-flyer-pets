@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mbr:mini_ares",
+      "textures": {
+        "default": "textures/entity/mini_ares"
+      },
+      "geometry": {
+        "default": "geometry.mini_ares"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

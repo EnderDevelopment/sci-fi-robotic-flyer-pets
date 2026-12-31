@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mbr:mini_artemis",
+      "textures": {
+        "default": "textures/entity/mini_artemis"
+      },
+      "geometry": {
+        "default": "geometry.mini_artemis"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
